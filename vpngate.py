@@ -68,27 +68,26 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
 # 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
-    # 443 优选域名（20 个三网优化核心池）
-    "mfa.gov.ua:443",
-    "saas.sin.fan:443",
-    "store.ubi.com:443",
-    "openai.com:443",
-    "cf.0sm.com:443",
-    "www.shopify.com:443",
-    "cf.877774.xyz:443",
-    "cdns.doon.eu.org:443",
-    "cdn.664667.xyz:443",
-    "www.nexusmods.com:443",
-    "cf.090227.xyz:443",
-    "cloudflare.182682.xyz:443",
-    "cf.licdn.top:443",
-    "freeyx.cloudflare88.eu.org:443",
-    "bestcf.onecf.eu.org:443",
-    "icook.tw:443",
-    "www.visa.com.sg:443",
-    "www.csgo.com:443",
-    "ip.sb:443",
-    "www.cloudflare-cn.com:443",
+  www.akasantech.com:443#SG 电信优选[www.akasantech.com 79ms]
+versantstore.pearson.com:443#SG 电信优选[versantstore.pearson.com 79ms]
+cdn.2x.nz:443#SG 电信优选[cdn.2x.nz 80ms]
+dianomi.com:443#SG 电信优选[dianomi.com 80ms]
+store.ubi.com:443#SG 电信优选[store.ubi.com 80ms]
+m.iyf.tv:443#SG 电信优选[m.iyf.tv 80ms]
+www.blibli.com:443#SG 电信优选[www.blibli.com 80ms]
+kickstarter.com:443#SG 电信优选[kickstarter.com 81ms]
+www.dbs.com.sg:443#SG 电信优选[www.dbs.com.sg 81ms]
+saas.072159.xyz:443#JP 电信优选[saas.072159.xyz 81ms]
+www.sofi.com:443#SG 电信优选[www.sofi.com 81ms]
+www.sage.com:443#SG 电信优选[www.sage.com 81ms]
+idc.urkeji.com:443#JP 电信优选[idc.urkeji.com 81ms]
+cf.877774.xyz:443#JP 电信优选[cf.877774.xyz 82ms]
+mail.notion.com:443#SG 电信优选[mail.notion.com 83ms]
+cf-ip-site.vov.moe:443#SG 电信优选[cf-ip-site.vov.moe 84ms]
+fn.130519.xyz:443#SG 电信优选[fn.130519.xyz 85ms]
+kniu.cc:443#SG 电信优选[kniu.cc 85ms]
+lt.1930812.xyz:443#SG 电信优选[lt.1930812.xyz 85ms]
+cfplus.255520.xyz:443#SG 电信优选[cfplus.255520.xyz 86ms]
     # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
     "saas.sin.fan:8443",
     "cf.090227.xyz:8443",
